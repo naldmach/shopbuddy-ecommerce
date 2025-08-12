@@ -11,6 +11,7 @@ A modern, full-featured e-commerce web application built with **C#** and **ASP.N
 ## ✨ Features
 
 ### 🛒 Core E-commerce Features
+
 - **Product Management**: Browse products by category, search functionality, and detailed product views
 - **Shopping Cart**: Add/remove items, update quantities, and view cart totals
 - **User Accounts**: User registration and authentication system (framework ready)
@@ -18,6 +19,7 @@ A modern, full-featured e-commerce web application built with **C#** and **ASP.N
 - **Responsive Design**: Mobile-first interface built with Bootstrap 5
 
 ### 🚀 Technical Features
+
 - **MVC Architecture**: Clean separation of concerns with proper layering
 - **Entity Framework Core**: Data access with code-first approach and migrations
 - **In-Memory Database**: Development-friendly database for testing and prototyping
@@ -27,16 +29,16 @@ A modern, full-featured e-commerce web application built with **C#** and **ASP.N
 
 ## 🛠️ Technology Stack
 
-| Component | Technology | Version |
-|-----------|------------|---------|
-| **Backend** | C#, ASP.NET Core | 9.0 |
-| **Framework** | ASP.NET Core MVC | 9.0 |
-| **Database** | Entity Framework Core | 9.0.8 |
-| **Database Provider** | In-Memory Database | 9.0.8 |
-| **Frontend** | HTML5, CSS3, JavaScript | - |
-| **UI Framework** | Bootstrap | 5.3 |
-| **Icons** | Bootstrap Icons | 1.11.0 |
-| **Development** | .NET 9.0 SDK | 9.0.301+ |
+| Component             | Technology              | Version  |
+| --------------------- | ----------------------- | -------- |
+| **Backend**           | C#, ASP.NET Core        | 9.0      |
+| **Framework**         | ASP.NET Core MVC        | 9.0      |
+| **Database**          | Entity Framework Core   | 9.0.8    |
+| **Database Provider** | In-Memory Database      | 9.0.8    |
+| **Frontend**          | HTML5, CSS3, JavaScript | -        |
+| **UI Framework**      | Bootstrap               | 5.3      |
+| **Icons**             | Bootstrap Icons         | 1.11.0   |
+| **Development**       | .NET 9.0 SDK            | 9.0.301+ |
 
 ## 📋 Prerequisites
 
@@ -50,17 +52,20 @@ Before running this application, ensure you have the following installed:
 ## 🚀 Quick Start
 
 ### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/yourusername/shopbuddy-ecommerce.git
 cd shopbuddy-ecommerce
 ```
 
 ### 2. Restore Dependencies
+
 ```bash
 dotnet restore
 ```
 
 ### 3. Run the Application
+
 ```bash
 # Option 1: Use the startup script
 ./start.sh
@@ -70,7 +75,9 @@ dotnet run
 ```
 
 ### 4. Access the Application
+
 Open your browser and navigate to:
+
 - **HTTPS**: https://localhost:7001
 - **HTTP**: http://localhost:5000
 
@@ -110,6 +117,7 @@ ShopBuddy/
 ## 🎯 Key Features Explained
 
 ### 📦 Product Catalog
+
 - **Grid Layout**: Responsive product grid with search and filtering
 - **Category Filtering**: Browse products by category with active state indicators
 - **Search Functionality**: Real-time search with debouncing (3+ characters)
@@ -117,6 +125,7 @@ ShopBuddy/
 - **Product Details**: Comprehensive product information with add-to-cart
 
 ### 🛒 Shopping Cart
+
 - **Session-Based**: Cart persists across browser sessions and page refreshes
 - **Quantity Management**: Update item quantities with real-time validation
 - **Smart Calculations**: Automatic tax (8%), shipping, and total calculations
@@ -124,6 +133,7 @@ ShopBuddy/
 - **Cart Operations**: Add, remove, update, and clear cart functionality
 
 ### 👤 User Experience
+
 - **Responsive Design**: Mobile-first approach that works on all devices
 - **Modern UI**: Clean, professional interface with Bootstrap 5
 - **Interactive Elements**: Hover effects, smooth transitions, and animations
@@ -133,9 +143,11 @@ ShopBuddy/
 ## 🔧 Configuration
 
 ### Database Configuration
+
 The application uses Entity Framework Core with an in-memory database for development. To switch to a production database:
 
 1. **Update Connection String** in `appsettings.json`:
+
 ```json
 {
   "ConnectionStrings": {
@@ -145,6 +157,7 @@ The application uses Entity Framework Core with an in-memory database for develo
 ```
 
 2. **Change Database Provider** in `Program.cs`:
+
 ```csharp
 // Replace this line:
 options.UseInMemoryDatabase("ShopBuddyDb");
@@ -154,13 +167,16 @@ options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnectio
 ```
 
 3. **Run Entity Framework Migrations**:
+
 ```bash
 dotnet ef migrations add InitialCreate
 dotnet ef database update
 ```
 
 ### Session Configuration
+
 Session timeout is configurable in `Program.cs`:
+
 ```csharp
 builder.Services.AddSession(options =>
 {
@@ -171,6 +187,7 @@ builder.Services.AddSession(options =>
 ```
 
 ### Environment Configuration
+
 - **Development**: Uses in-memory database and detailed error pages
 - **Production**: Configure for your production database and enable HTTPS
 
@@ -187,16 +204,19 @@ The application is built with mobile-first responsive design principles:
 ## 🚀 Deployment
 
 ### Local Development
+
 ```bash
 dotnet run
 ```
 
 ### Production Build
+
 ```bash
 dotnet publish -c Release -o ./publish
 ```
 
 ### Docker Support
+
 ```dockerfile
 FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS base
 WORKDIR /app
@@ -245,6 +265,7 @@ docker run -p 8080:80 shopbuddy
 ## 🧪 Testing
 
 ### Running Tests
+
 ```bash
 # Run all tests
 dotnet test
@@ -254,7 +275,9 @@ dotnet test --collect:"XPlat Code Coverage"
 ```
 
 ### Test Structure
+
 The application includes:
+
 - **Unit Tests**: Test individual components and methods
 - **Integration Tests**: Test database operations and API endpoints
 - **Mock Data**: Sample data for development and testing
@@ -264,32 +287,39 @@ The application includes:
 We welcome contributions! Please follow these steps:
 
 ### 1. Fork the Repository
+
 Fork the project to your GitHub account.
 
 ### 2. Create a Feature Branch
+
 ```bash
 git checkout -b feature/amazing-feature
 ```
 
 ### 3. Make Your Changes
+
 - Write clean, documented code
 - Follow existing coding standards
 - Add tests for new functionality
 
 ### 4. Commit Your Changes
+
 ```bash
 git commit -m "Add amazing feature"
 ```
 
 ### 5. Push to Your Fork
+
 ```bash
 git push origin feature/amazing-feature
 ```
 
 ### 6. Create a Pull Request
+
 Submit a pull request with a clear description of your changes.
 
 ### Contribution Guidelines
+
 - Follow C# coding conventions
 - Use meaningful commit messages
 - Include tests for new features
@@ -303,12 +333,14 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ## 🆘 Support & Community
 
 ### Getting Help
+
 - 📖 **Documentation**: Check this README and code comments
 - 🐛 **Issues**: Report bugs via GitHub Issues
 - 💬 **Discussions**: Use GitHub Discussions for questions
 - 📧 **Contact**: Reach out to the maintainers
 
 ### Community Guidelines
+
 - Be respectful and inclusive
 - Help others learn and grow
 - Share knowledge and best practices
@@ -317,6 +349,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ## 🔮 Roadmap & Future Enhancements
 
 ### 🚧 Planned Features
+
 - [ ] **Payment Gateway Integration** (Stripe, PayPal)
 - [ ] **User Authentication & Authorization** (Identity Framework)
 - [ ] **Admin Panel** for product and order management
@@ -329,6 +362,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - [ ] **Inventory Management** with low stock alerts
 
 ### 🔧 Technical Improvements
+
 - [ ] **API Documentation** with Swagger/OpenAPI
 - [ ] **Caching Layer** with Redis
 - [ ] **Background Jobs** with Hangfire
@@ -369,6 +403,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 [![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-9.0-green.svg)](https://dotnet.microsoft.com/apps/aspnet)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-*Star this repository if you find it helpful! ⭐*
+_Star this repository if you find it helpful! ⭐_
 
 </div>
