@@ -388,16 +388,16 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📞 Contact Information
 
-- **Project Maintainer**: [Your Name]
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **Email**: your.email@example.com
-- **Project Link**: [https://github.com/yourusername/shopbuddy-ecommerce](https://github.com/yourusername/shopbuddy-ecommerce)
+- **Project Maintainer**: [Donald Machon]
+- **GitHub**: [@naldmach](https://github.com/naldmach)
+- **Email**: donald.develops@gmail.com
+- **Project Link**: [https://github.com/naldmach/shopbuddy-ecommerce](https://github.com/naldmach/shopbuddy-ecommerce)
 
 ---
 
 <div align="center">
 
-**Built with ❤️ using ASP.NET Core and Bootstrap**
+**Built using ASP.NET Core and Bootstrap**
 
 [![.NET](https://img.shields.io/badge/.NET-9.0-blue.svg)](https://dotnet.microsoft.com/download/dotnet/9.0)
 [![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-9.0-green.svg)](https://dotnet.microsoft.com/apps/aspnet)
