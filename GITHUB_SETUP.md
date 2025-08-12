@@ -32,6 +32,7 @@ Choose a license: ❌ Don't add (we already have one)
 ### 1.2 Copy Repository URL
 
 After creating the repository, copy the URL:
+
 - **HTTPS**: `https://github.com/yourusername/shopbuddy-ecommerce.git`
 - **SSH**: `git@github.com:yourusername/shopbuddy-ecommerce.git`
 
@@ -56,6 +57,7 @@ git remote -v
 ```
 
 You should see:
+
 ```
 origin  https://github.com/yourusername/shopbuddy-ecommerce.git (fetch)
 origin  https://github.com/yourusername/shopbuddy-ecommerce.git (push)
@@ -89,6 +91,7 @@ After pushing, update the README.md file to replace placeholder URLs:
 
 1. **Description**: Ensure the repository description is set
 2. **Topics**: Add relevant topics like:
+
    - `csharp`
    - `aspnet-core`
    - `ecommerce`
@@ -108,10 +111,9 @@ Create `.github/ISSUE_TEMPLATE/bug_report.md`:
 ---
 name: Bug report
 about: Create a report to help us improve
-title: ''
+title: ""
 labels: bug
-assignees: ''
-
+assignees: ""
 ---
 
 **Describe the bug**
@@ -119,6 +121,7 @@ A clear and concise description of what the bug is.
 
 **To Reproduce**
 Steps to reproduce the behavior:
+
 1. Go to '...'
 2. Click on '....'
 3. Scroll down to '....'
@@ -131,9 +134,10 @@ A clear and concise description of what you expected to happen.
 If applicable, add screenshots to help explain your problem.
 
 **Environment:**
- - OS: [e.g. Windows 10, macOS, Ubuntu]
- - Browser: [e.g. Chrome, Firefox, Safari]
- - .NET Version: [e.g. 9.0]
+
+- OS: [e.g. Windows 10, macOS, Ubuntu]
+- Browser: [e.g. Chrome, Firefox, Safari]
+- .NET Version: [e.g. 9.0]
 
 **Additional context**
 Add any other context about the problem here.
@@ -145,20 +149,24 @@ Create `.github/pull_request_template.md`:
 
 ```markdown
 ## Description
+
 Brief description of changes made.
 
 ## Type of Change
+
 - [ ] Bug fix (non-breaking change which fixes an issue)
 - [ ] New feature (non-breaking change which adds functionality)
 - [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
 - [ ] Documentation update
 
 ## Testing
+
 - [ ] I have tested this change locally
 - [ ] I have added tests that prove my fix is effective or that my feature works
 - [ ] All tests pass
 
 ## Checklist
+
 - [ ] My code follows the style guidelines of this project
 - [ ] I have performed a self-review of my own code
 - [ ] I have commented my code, particularly in hard-to-understand areas
@@ -180,6 +188,7 @@ Brief description of changes made.
 ## 🎉 Initial Release
 
 ### Features
+
 - ✅ Full e-commerce functionality
 - ✅ Product catalog with search and filtering
 - ✅ Shopping cart with session management
@@ -188,18 +197,21 @@ Brief description of changes made.
 - ✅ MVC architecture
 
 ### Technical Details
+
 - ASP.NET Core 9.0
 - Entity Framework Core 9.0.8
 - Bootstrap 5.3
 - In-Memory Database for development
 
 ### Getting Started
+
 1. Clone the repository
 2. Run `dotnet restore`
 3. Run `dotnet run`
 4. Access at http://localhost:5000
 
 ### Documentation
+
 See README.md for comprehensive setup and usage instructions.
 ```
 
@@ -265,6 +277,7 @@ After setting up your GitHub repository:
 ### Common Issues
 
 **Authentication Error:**
+
 ```bash
 # Generate Personal Access Token on GitHub
 # Use token as password when pushing
@@ -274,12 +287,14 @@ git push origin main
 ```
 
 **Remote Already Exists:**
+
 ```bash
 git remote remove origin
 git remote add origin https://github.com/yourusername/shopbuddy-ecommerce.git
 ```
 
 **Push Rejected:**
+
 ```bash
 git pull origin main --allow-unrelated-histories
 git push origin main
@@ -287,9 +302,10 @@ git push origin main
 
 ## 🎉 Congratulations!
 
-You've successfully set up your GitHub repository for the ShopBuddy E-commerce Platform! 
+You've successfully set up your GitHub repository for the ShopBuddy E-commerce Platform!
 
 Your project is now:
+
 - ✅ Version controlled with Git
 - ✅ Hosted on GitHub
 - ✅ Open source with MIT License
